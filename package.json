@@ -1,0 +1,17 @@
+{
+  "name": "@chescalux/fortuna",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compare buying a franchise with building the same location alone: cash needed, break-even, payback, fees. Runs in the browser.",
+  "type": "module",
+  "exports": "./src/engine.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": "github:chescalux/fortuna"
+}
